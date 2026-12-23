@@ -1,0 +1,64 @@
+{
+  "name": "practice",
+  "capacity": 60,
+  "booking_days": 30,
+  "market": {
+    "leisure_volume": 12.0,
+    "leisure_wtp": 80.0,
+    "leisure_timing": 1.0,
+    "business_volume": 4.5,
+    "business_wtp": 350.0,
+    "business_timing": 3.0
+  },
+  "night_types": {
+    "weekday": {
+      "leisure": 0.7,
+      "business": 1.2
+    },
+    "weekend": {
+      "leisure": 1.4,
+      "business": 0.5
+    },
+    "conference": {
+      "leisure": 0.8,
+      "business": 2.0,
+      "business_books_early": false
+    }
+  },
+  "price_war": {
+    "leisure_wtp_factor": 0.75,
+    "leisure_volume_factor": 0.85
+  },
+  "overbooking": {
+    "limit": 15,
+    "no_show_rate": 0.08,
+    "walk_cost": 350.0
+  },
+  "training": {
+    "episodes": 4000,
+    "time_limit_seconds": 300,
+    "night_type_probs": {
+      "weekday": 0.55,
+      "weekend": 0.3,
+      "conference": 0.15
+    },
+    "price_war_prob": 0.3
+  },
+  "season": {
+    "nights": 60,
+    "conference_nights": [
+      9,
+      10,
+      23,
+      44,
+      45,
+      46
+    ],
+    "price_war_from_night": 30,
+    "eval_seeds": [
+      101,
+      102,
+      103
+    ]
+  }
+}
